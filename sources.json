@@ -1,0 +1,14 @@
+{
+  "fall": {
+    "code": 20203,
+    "label": "Fall 2020"
+  },
+  "spring": {
+    "code": 20211,
+    "label": "Spring 2021"
+  },
+  "summer": {
+    "code": 20212,
+    "label": "Summer 2021"
+  }
+}

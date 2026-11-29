@@ -1,0 +1,3 @@
+[build]
+  command = "node scripts/refresh-data.js && node build.cjs"
+  publish = "."

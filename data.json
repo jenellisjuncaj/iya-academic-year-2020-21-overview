@@ -1,0 +1,1659 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T18:22:58.269Z",
+  "terms": {
+    "fall": {
+      "rows": [
+        {
+          "id": "20203:10200",
+          "section": "10200",
+          "prefix": "ACAD",
+          "number": "174",
+          "title": "Innovators Forum",
+          "enrolled": 32,
+          "capacity": 32,
+          "credits": 2
+        },
+        {
+          "id": "20203:10202",
+          "section": "10202",
+          "prefix": "ACAD",
+          "number": "176",
+          "title": "Rapid Visualization",
+          "enrolled": 32,
+          "capacity": 32,
+          "credits": 4
+        },
+        {
+          "id": "20203:10242",
+          "section": "10242",
+          "prefix": "ACAD",
+          "number": "176",
+          "title": "Rapid Visualization",
+          "enrolled": 24,
+          "capacity": 34,
+          "credits": 4
+        },
+        {
+          "id": "20203:10243",
+          "section": "10243",
+          "prefix": "ACAD",
+          "number": "177",
+          "title": "Digital Toolbox for Design",
+          "enrolled": 34,
+          "capacity": 40,
+          "credits": 2
+        },
+        {
+          "id": "20203:10209",
+          "section": "10209",
+          "prefix": "ACAD",
+          "number": "177",
+          "title": "Digital Toolbox for Design",
+          "enrolled": 30,
+          "capacity": 30,
+          "credits": 2
+        },
+        {
+          "id": "20203:10222",
+          "section": "10222",
+          "prefix": "ACAD",
+          "number": "180",
+          "title": "Digital Toolbox: Sound and Audio",
+          "enrolled": 29,
+          "capacity": 31,
+          "credits": 2
+        },
+        {
+          "id": "20203:10207",
+          "section": "10207",
+          "prefix": "ACAD",
+          "number": "181",
+          "title": "Disruptive Innovation",
+          "enrolled": 32,
+          "capacity": 32,
+          "credits": 4
+        },
+        {
+          "id": "20203:10204",
+          "section": "10204",
+          "prefix": "ACAD",
+          "number": "182",
+          "title": "Case Studies in Innovation",
+          "enrolled": 18,
+          "capacity": 28,
+          "credits": 4
+        },
+        {
+          "id": "20203:10201",
+          "section": "10201",
+          "prefix": "ACAD",
+          "number": "188",
+          "title": "Digital Toolbox: Modeling Products I",
+          "enrolled": 25,
+          "capacity": 42,
+          "credits": 2
+        },
+        {
+          "id": "20203:10203",
+          "section": "10203",
+          "prefix": "ACAD",
+          "number": "189",
+          "title": "Digital Toolbox: Modeling Products II",
+          "enrolled": 19,
+          "capacity": 24,
+          "credits": 2
+        },
+        {
+          "id": "20203:10234",
+          "section": "10234",
+          "prefix": "ACAD",
+          "number": "207",
+          "title": "Multimedia for Designers and Entrepreneurs I",
+          "enrolled": 28,
+          "capacity": 28,
+          "credits": 4
+        },
+        {
+          "id": "20203:10233",
+          "section": "10233",
+          "prefix": "ACAD",
+          "number": "207",
+          "title": "Multimedia for Designers and Entrepreneurs I",
+          "enrolled": 10,
+          "capacity": 19,
+          "credits": 4
+        },
+        {
+          "id": "20203:10232",
+          "section": "10232",
+          "prefix": "ACAD",
+          "number": "245",
+          "title": "Product Design I",
+          "enrolled": 15,
+          "capacity": 24,
+          "credits": 4
+        },
+        {
+          "id": "20203:10214",
+          "section": "10214",
+          "prefix": "ACAD",
+          "number": "261",
+          "title": "Human Health and Technology",
+          "enrolled": 4,
+          "capacity": 30,
+          "credits": 4
+        },
+        {
+          "id": "20203:10205",
+          "section": "10205",
+          "prefix": "ACAD",
+          "number": "275",
+          "title": "Dev I",
+          "enrolled": 17,
+          "capacity": 28,
+          "credits": 4
+        },
+        {
+          "id": "20203:10210",
+          "section": "10210",
+          "prefix": "ACAD",
+          "number": "276",
+          "title": "Dev II",
+          "enrolled": 30,
+          "capacity": 40,
+          "credits": 4
+        },
+        {
+          "id": "20203:10230",
+          "section": "10230",
+          "prefix": "ACAD",
+          "number": "302",
+          "title": "The Hacker Imagination: from Ancient Greece to   Cupertino                                       ",
+          "enrolled": 34,
+          "capacity": 40,
+          "credits": 4
+        },
+        {
+          "id": "20203:10245",
+          "section": "10245",
+          "prefix": "ACAD",
+          "number": "324",
+          "title": "The Practice of Design: Ideation to Innovation",
+          "enrolled": 28,
+          "capacity": 29,
+          "credits": 4
+        },
+        {
+          "id": "20203:10206",
+          "section": "10206",
+          "prefix": "ACAD",
+          "number": "324",
+          "title": "The Practice of Design: Ideation to Innovation",
+          "enrolled": 31,
+          "capacity": 35,
+          "credits": 4
+        },
+        {
+          "id": "20203:10215",
+          "section": "10215",
+          "prefix": "ACAD",
+          "number": "362",
+          "title": "Analytics for Health Innovators",
+          "enrolled": 10,
+          "capacity": 30,
+          "credits": 4
+        },
+        {
+          "id": "20203:10224",
+          "section": "10224",
+          "prefix": "ACAD",
+          "number": "376",
+          "title": "Discerning and Making I: Concept and Feasibility",
+          "enrolled": 14,
+          "capacity": 27,
+          "credits": 4
+        },
+        {
+          "id": "20203:10217",
+          "section": "10217",
+          "prefix": "ACAD",
+          "number": "419",
+          "title": "Professional Internship",
+          "enrolled": 4,
+          "capacity": 10,
+          "credits": 2
+        },
+        {
+          "id": "20203:10240",
+          "section": "10240",
+          "prefix": "ACAD",
+          "number": "419",
+          "title": "Professional Internship",
+          "enrolled": 1,
+          "capacity": 1,
+          "credits": 2
+        },
+        {
+          "id": "20203:10216",
+          "section": "10216",
+          "prefix": "ACAD",
+          "number": "475A",
+          "title": "The Garage Experience",
+          "enrolled": 32,
+          "capacity": 33,
+          "credits": 4
+        },
+        {
+          "id": "20203:10220",
+          "section": "10220",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 2,
+          "capacity": 20,
+          "credits": null
+        },
+        {
+          "id": "20203:10229",
+          "section": "10229",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 2,
+          "credits": null
+        },
+        {
+          "id": "20203:10238",
+          "section": "10238",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 2,
+          "capacity": 2,
+          "credits": null
+        },
+        {
+          "id": "20203:10239",
+          "section": "10239",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "credits": null
+        },
+        {
+          "id": "20203:10246",
+          "section": "10246",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "credits": null
+        },
+        {
+          "id": "20203:10226",
+          "section": "10226",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 20,
+          "credits": null
+        },
+        {
+          "id": "20203:10227",
+          "section": "10227",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 20,
+          "credits": null
+        },
+        {
+          "id": "20203:10228",
+          "section": "10228",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 2,
+          "credits": null
+        },
+        {
+          "id": "20203:10231",
+          "section": "10231",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 2,
+          "credits": null
+        },
+        {
+          "id": "20203:10236",
+          "section": "10236",
+          "prefix": "ACAD",
+          "number": "491",
+          "title": "Individual Instruction",
+          "enrolled": 1,
+          "capacity": 1,
+          "credits": 4
+        },
+        {
+          "id": "20203:10237",
+          "section": "10237",
+          "prefix": "ACAD",
+          "number": "491",
+          "title": "Individual Instruction",
+          "enrolled": 1,
+          "capacity": 1,
+          "credits": 4
+        },
+        {
+          "id": "20203:10219",
+          "section": "10219",
+          "prefix": "ACAD",
+          "number": "499",
+          "title": "Special Topics",
+          "enrolled": 9,
+          "capacity": 30,
+          "credits": 4
+        },
+        {
+          "id": "20203:34060",
+          "section": "34060",
+          "prefix": "IDSN",
+          "number": "510",
+          "title": "Integrative Practices Residential",
+          "enrolled": 34,
+          "capacity": 40,
+          "credits": 2
+        },
+        {
+          "id": "20203:34062",
+          "section": "34062",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 24,
+          "capacity": 24,
+          "credits": 2
+        },
+        {
+          "id": "20203:34072",
+          "section": "34072",
+          "prefix": "IDSN",
+          "number": "520",
+          "title": "Design Essentials",
+          "enrolled": 22,
+          "capacity": 30,
+          "credits": 3
+        },
+        {
+          "id": "20203:34083",
+          "section": "34083",
+          "prefix": "IDSN",
+          "number": "525",
+          "title": "Business Essentials",
+          "enrolled": 18,
+          "capacity": 30,
+          "credits": 3
+        },
+        {
+          "id": "20203:34093",
+          "section": "34093",
+          "prefix": "IDSN",
+          "number": "530",
+          "title": "Technology Essentials",
+          "enrolled": 23,
+          "capacity": 30,
+          "credits": 3
+        },
+        {
+          "id": "20203:34103",
+          "section": "34103",
+          "prefix": "IDSN",
+          "number": "540",
+          "title": "Processes and Perspectives",
+          "enrolled": 14,
+          "capacity": 20,
+          "credits": 4
+        },
+        {
+          "id": "20203:34102",
+          "section": "34102",
+          "prefix": "IDSN",
+          "number": "540",
+          "title": "Processes and Perspectives",
+          "enrolled": 20,
+          "capacity": 20,
+          "credits": 4
+        },
+        {
+          "id": "20203:34112",
+          "section": "34112",
+          "prefix": "IDSN",
+          "number": "545",
+          "title": "Integrative Project",
+          "enrolled": 17,
+          "capacity": 25,
+          "credits": 2
+        },
+        {
+          "id": "20203:34122",
+          "section": "34122",
+          "prefix": "IDSN",
+          "number": "550",
+          "title": "Opportunity and Uncertainty",
+          "enrolled": 21,
+          "capacity": 21,
+          "credits": 4
+        },
+        {
+          "id": "20203:34142",
+          "section": "34142",
+          "prefix": "IDSN",
+          "number": "560",
+          "title": "Narrative and Storytelling",
+          "enrolled": 15,
+          "capacity": 15,
+          "credits": 4
+        },
+        {
+          "id": "20203:34143",
+          "section": "34143",
+          "prefix": "IDSN",
+          "number": "560",
+          "title": "Narrative and Storytelling",
+          "enrolled": 13,
+          "capacity": 15,
+          "credits": 4
+        },
+        {
+          "id": "20203:34167",
+          "section": "34167",
+          "prefix": "IDSN",
+          "number": "577",
+          "title": "Finance for Entrepreneurs",
+          "enrolled": 18,
+          "capacity": 20,
+          "credits": 3
+        },
+        {
+          "id": "20203:34170",
+          "section": "34170",
+          "prefix": "IDSN",
+          "number": "585",
+          "title": "Capstone",
+          "enrolled": 11,
+          "capacity": 40,
+          "credits": 3
+        },
+        {
+          "id": "20203:34176",
+          "section": "34176",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20203:34177",
+          "section": "34177",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20203:34179",
+          "section": "34179",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 3,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20203:34181",
+          "section": "34181",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 4,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20203:34182",
+          "section": "34182",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20203:34183",
+          "section": "34183",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20203:34185",
+          "section": "34185",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20203:34188",
+          "section": "34188",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20203:34190",
+          "section": "34190",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20203:34191",
+          "section": "34191",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 5,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20203:34193",
+          "section": "34193",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20203:34194",
+          "section": "34194",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 2,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20203:34197",
+          "section": "34197",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 4,
+          "capacity": 20,
+          "credits": 2
+        },
+        {
+          "id": "20203:34196",
+          "section": "34196",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 13,
+          "capacity": 20,
+          "credits": 1
+        },
+        {
+          "id": "20203:34195",
+          "section": "34195",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 10,
+          "capacity": 20,
+          "credits": 2
+        },
+        {
+          "id": "20203:34700",
+          "section": "34700",
+          "prefix": "PRIN",
+          "number": "501",
+          "title": "The Creator's Mindset",
+          "enrolled": 10,
+          "capacity": 18,
+          "credits": 4
+        },
+        {
+          "id": "20203:34701",
+          "section": "34701",
+          "prefix": "PRIN",
+          "number": "502",
+          "title": "History and Theory of Product Innovation",
+          "enrolled": 10,
+          "capacity": 12,
+          "credits": 2
+        },
+        {
+          "id": "20203:34702",
+          "section": "34702",
+          "prefix": "PRIN",
+          "number": "503",
+          "title": "Principles of Human-Centered Design",
+          "enrolled": 11,
+          "capacity": 12,
+          "credits": 2
+        },
+        {
+          "id": "20203:34703",
+          "section": "34703",
+          "prefix": "PRIN",
+          "number": "510",
+          "title": "Foundation Studio",
+          "enrolled": 7,
+          "capacity": 12,
+          "credits": 4
+        },
+        {
+          "id": "20203:34704",
+          "section": "34704",
+          "prefix": "PRIN",
+          "number": "515",
+          "title": "Maker Foundation I",
+          "enrolled": 4,
+          "capacity": 12,
+          "credits": 2
+        },
+        {
+          "id": "20203:34705",
+          "section": "34705",
+          "prefix": "PRIN",
+          "number": "516",
+          "title": "Maker Foundation II",
+          "enrolled": 5,
+          "capacity": 12,
+          "credits": 2
+        }
+      ],
+      "totals": {
+        "enrollment": 892,
+        "capacity": 1329,
+        "available": 437,
+        "sections": 70,
+        "sch": 2755,
+        "omittedSections": 21,
+        "omittedEnrollment": 24
+      },
+      "excluded": [
+        {
+          "section": "10235",
+          "reason": "Cancelled"
+        },
+        {
+          "section": "34121",
+          "reason": "Cancelled"
+        }
+      ],
+      "code": 20203,
+      "label": "Fall 2020",
+      "url": "https://classes.usc.edu/term/20203/catalogue/school",
+      "snapshotAt": "2026-11-29T18:21:52.288Z",
+      "snapshot": "11/29/2026, 10:21:52 AM PST",
+      "error": null
+    },
+    "spring": {
+      "rows": [
+        {
+          "id": "20211:10200",
+          "section": "10200",
+          "prefix": "ACAD",
+          "number": "174",
+          "title": "Innovators Forum",
+          "enrolled": 35,
+          "capacity": 36,
+          "credits": 2
+        },
+        {
+          "id": "20211:10202",
+          "section": "10202",
+          "prefix": "ACAD",
+          "number": "176",
+          "title": "Rapid Visualization",
+          "enrolled": 24,
+          "capacity": 30,
+          "credits": 4
+        },
+        {
+          "id": "20211:10221",
+          "section": "10221",
+          "prefix": "ACAD",
+          "number": "177",
+          "title": "Digital Toolbox for Design",
+          "enrolled": 32,
+          "capacity": 40,
+          "credits": 2
+        },
+        {
+          "id": "20211:10218",
+          "section": "10218",
+          "prefix": "ACAD",
+          "number": "178",
+          "title": "Digital Toolbox: Motion Graphics",
+          "enrolled": 26,
+          "capacity": 31,
+          "credits": 2
+        },
+        {
+          "id": "20211:10215",
+          "section": "10215",
+          "prefix": "ACAD",
+          "number": "178",
+          "title": "Digital Toolbox: Motion Graphics",
+          "enrolled": 34,
+          "capacity": 34,
+          "credits": 2
+        },
+        {
+          "id": "20211:10201",
+          "section": "10201",
+          "prefix": "ACAD",
+          "number": "181",
+          "title": "Disruptive Innovation",
+          "enrolled": 28,
+          "capacity": 34,
+          "credits": 4
+        },
+        {
+          "id": "20211:10208",
+          "section": "10208",
+          "prefix": "ACAD",
+          "number": "182",
+          "title": "Case Studies in Innovation",
+          "enrolled": 32,
+          "capacity": 32,
+          "credits": 4
+        },
+        {
+          "id": "20211:10213",
+          "section": "10213",
+          "prefix": "ACAD",
+          "number": "187",
+          "title": "Digital Toolbox: 3D Design",
+          "enrolled": 27,
+          "capacity": 40,
+          "credits": 2
+        },
+        {
+          "id": "20211:10237",
+          "section": "10237",
+          "prefix": "ACAD",
+          "number": "188",
+          "title": "Digital Toolbox: Modeling Products I",
+          "enrolled": 23,
+          "capacity": 34,
+          "credits": 2
+        },
+        {
+          "id": "20211:10238",
+          "section": "10238",
+          "prefix": "ACAD",
+          "number": "189",
+          "title": "Digital Toolbox: Modeling Products II",
+          "enrolled": 14,
+          "capacity": 34,
+          "credits": 2
+        },
+        {
+          "id": "20211:10240",
+          "section": "10240",
+          "prefix": "ACAD",
+          "number": "207",
+          "title": "Multimedia for Designers and Entrepreneurs I",
+          "enrolled": 20,
+          "capacity": 30,
+          "credits": 4
+        },
+        {
+          "id": "20211:10242",
+          "section": "10242",
+          "prefix": "ACAD",
+          "number": "240",
+          "title": "Materials: Denim to Nanotubes",
+          "enrolled": 23,
+          "capacity": 30,
+          "credits": 4
+        },
+        {
+          "id": "20211:10232",
+          "section": "10232",
+          "prefix": "ACAD",
+          "number": "245",
+          "title": "Product Design I",
+          "enrolled": 15,
+          "capacity": 15,
+          "credits": 4
+        },
+        {
+          "id": "20211:10236",
+          "section": "10236",
+          "prefix": "ACAD",
+          "number": "245",
+          "title": "Product Design I",
+          "enrolled": 15,
+          "capacity": 15,
+          "credits": 4
+        },
+        {
+          "id": "20211:10210",
+          "section": "10210",
+          "prefix": "ACAD",
+          "number": "255",
+          "title": "Advancing Journalism with Human-Centered Design",
+          "enrolled": 7,
+          "capacity": 30,
+          "credits": 4
+        },
+        {
+          "id": "20211:10244",
+          "section": "10244",
+          "prefix": "ACAD",
+          "number": "260",
+          "title": "Introduction to Healthcare Innovation",
+          "enrolled": 5,
+          "capacity": 34,
+          "credits": 4
+        },
+        {
+          "id": "20211:10209",
+          "section": "10209",
+          "prefix": "ACAD",
+          "number": "275",
+          "title": "Dev I",
+          "enrolled": 28,
+          "capacity": 34,
+          "credits": 4
+        },
+        {
+          "id": "20211:10211",
+          "section": "10211",
+          "prefix": "ACAD",
+          "number": "276",
+          "title": "Dev II",
+          "enrolled": 11,
+          "capacity": 30,
+          "credits": 4
+        },
+        {
+          "id": "20211:10229",
+          "section": "10229",
+          "prefix": "ACAD",
+          "number": "277",
+          "title": "Dev III: Advanced Topics",
+          "enrolled": 12,
+          "capacity": 30,
+          "credits": 4
+        },
+        {
+          "id": "20211:10231",
+          "section": "10231",
+          "prefix": "ACAD",
+          "number": "280",
+          "title": "Designing for Digital Experiences",
+          "enrolled": 24,
+          "capacity": 30,
+          "credits": 4
+        },
+        {
+          "id": "20211:10246",
+          "section": "10246",
+          "prefix": "ACAD",
+          "number": "281",
+          "title": "Designing for Live Experiences",
+          "enrolled": 16,
+          "capacity": 30,
+          "credits": 4
+        },
+        {
+          "id": "20211:10206",
+          "section": "10206",
+          "prefix": "ACAD",
+          "number": "307",
+          "title": "Multimedia for Designers and Entrepreneurs II",
+          "enrolled": 5,
+          "capacity": 10,
+          "credits": 4
+        },
+        {
+          "id": "20211:10233",
+          "section": "10233",
+          "prefix": "ACAD",
+          "number": "309",
+          "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
+          "enrolled": 90,
+          "capacity": 95,
+          "credits": 4
+        },
+        {
+          "id": "20211:10239",
+          "section": "10239",
+          "prefix": "ACAD",
+          "number": "324",
+          "title": "The Practice of Design: Ideation to Innovation",
+          "enrolled": 30,
+          "capacity": 34,
+          "credits": 4
+        },
+        {
+          "id": "20211:10205",
+          "section": "10205",
+          "prefix": "ACAD",
+          "number": "345",
+          "title": "Product Design II",
+          "enrolled": 13,
+          "capacity": 30,
+          "credits": 4
+        },
+        {
+          "id": "20211:10214",
+          "section": "10214",
+          "prefix": "ACAD",
+          "number": "360",
+          "title": "Design Strategy: Problem Solving for Organizations",
+          "enrolled": 30,
+          "capacity": 36,
+          "credits": 4
+        },
+        {
+          "id": "20211:10243",
+          "section": "10243",
+          "prefix": "ACAD",
+          "number": "377",
+          "title": "Discerning and Making II: Creation and Implementation",
+          "enrolled": 20,
+          "capacity": 34,
+          "credits": 4
+        },
+        {
+          "id": "20211:10217",
+          "section": "10217",
+          "prefix": "ACAD",
+          "number": "419",
+          "title": "Professional Internship",
+          "enrolled": 3,
+          "capacity": 30,
+          "credits": 2
+        },
+        {
+          "id": "20211:10207",
+          "section": "10207",
+          "prefix": "ACAD",
+          "number": "475B",
+          "title": "The Garage Experience",
+          "enrolled": 32,
+          "capacity": 32,
+          "credits": 4
+        },
+        {
+          "id": "20211:10220",
+          "section": "10220",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20211:10226",
+          "section": "10226",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": 3
+        },
+        {
+          "id": "20211:10227",
+          "section": "10227",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20211:10228",
+          "section": "10228",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20211:10241",
+          "section": "10241",
+          "prefix": "ACAD",
+          "number": "491",
+          "title": "Individual Instruction",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20211:10216",
+          "section": "10216",
+          "prefix": "ACAD",
+          "number": "499",
+          "title": "Special Topics",
+          "enrolled": 21,
+          "capacity": 30,
+          "credits": 2
+        },
+        {
+          "id": "20211:10248",
+          "section": "10248",
+          "prefix": "ACAD",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 20,
+          "credits": null
+        },
+        {
+          "id": "20211:10249",
+          "section": "10249",
+          "prefix": "ACAD",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 20,
+          "credits": null
+        },
+        {
+          "id": "20211:34060",
+          "section": "34060",
+          "prefix": "IDSN",
+          "number": "510",
+          "title": "Integrative Practices Residential",
+          "enrolled": 40,
+          "capacity": 41,
+          "credits": 2
+        },
+        {
+          "id": "20211:34062",
+          "section": "34062",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 27,
+          "capacity": 30,
+          "credits": 2
+        },
+        {
+          "id": "20211:34072",
+          "section": "34072",
+          "prefix": "IDSN",
+          "number": "520",
+          "title": "Design Essentials",
+          "enrolled": 23,
+          "capacity": 25,
+          "credits": 3
+        },
+        {
+          "id": "20211:34083",
+          "section": "34083",
+          "prefix": "IDSN",
+          "number": "525",
+          "title": "Business Essentials",
+          "enrolled": 24,
+          "capacity": 25,
+          "credits": 3
+        },
+        {
+          "id": "20211:34093",
+          "section": "34093",
+          "prefix": "IDSN",
+          "number": "530",
+          "title": "Technology Essentials",
+          "enrolled": 26,
+          "capacity": 30,
+          "credits": 3
+        },
+        {
+          "id": "20211:34102",
+          "section": "34102",
+          "prefix": "IDSN",
+          "number": "540",
+          "title": "Processes and Perspectives",
+          "enrolled": 19,
+          "capacity": 20,
+          "credits": 4
+        },
+        {
+          "id": "20211:34103",
+          "section": "34103",
+          "prefix": "IDSN",
+          "number": "540",
+          "title": "Processes and Perspectives",
+          "enrolled": 20,
+          "capacity": 21,
+          "credits": 4
+        },
+        {
+          "id": "20211:34112",
+          "section": "34112",
+          "prefix": "IDSN",
+          "number": "545",
+          "title": "Integrative Project",
+          "enrolled": 21,
+          "capacity": 30,
+          "credits": 2
+        },
+        {
+          "id": "20211:34121",
+          "section": "34121",
+          "prefix": "IDSN",
+          "number": "550",
+          "title": "Opportunity and Uncertainty",
+          "enrolled": 20,
+          "capacity": 25,
+          "credits": 4
+        },
+        {
+          "id": "20211:34142",
+          "section": "34142",
+          "prefix": "IDSN",
+          "number": "560",
+          "title": "Narrative and Storytelling",
+          "enrolled": 24,
+          "capacity": 25,
+          "credits": 4
+        },
+        {
+          "id": "20211:34170",
+          "section": "34170",
+          "prefix": "IDSN",
+          "number": "585",
+          "title": "Capstone",
+          "enrolled": 23,
+          "capacity": 40,
+          "credits": 3
+        },
+        {
+          "id": "20211:34181",
+          "section": "34181",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20211:34187",
+          "section": "34187",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 2,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20211:34191",
+          "section": "34191",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20211:34195",
+          "section": "34195",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 18,
+          "capacity": 25,
+          "credits": 3
+        },
+        {
+          "id": "20211:34196",
+          "section": "34196",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 11,
+          "capacity": 20,
+          "credits": 2
+        },
+        {
+          "id": "20211:34198",
+          "section": "34198",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 12,
+          "capacity": 20,
+          "credits": 2
+        },
+        {
+          "id": "20211:34199",
+          "section": "34199",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 15,
+          "capacity": 20,
+          "credits": 2
+        },
+        {
+          "id": "20211:34197",
+          "section": "34197",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 8,
+          "capacity": 20,
+          "credits": 2
+        },
+        {
+          "id": "20211:34714",
+          "section": "34714",
+          "prefix": "PRIN",
+          "number": "504",
+          "title": "Aesthetics of Form I",
+          "enrolled": 7,
+          "capacity": 12,
+          "credits": 4
+        },
+        {
+          "id": "20211:34713",
+          "section": "34713",
+          "prefix": "PRIN",
+          "number": "520",
+          "title": "Creator's Studio",
+          "enrolled": 9,
+          "capacity": 12,
+          "credits": 4
+        },
+        {
+          "id": "20211:34717",
+          "section": "34717",
+          "prefix": "PRIN",
+          "number": "525",
+          "title": "Physical Maker Lab",
+          "enrolled": 5,
+          "capacity": 12,
+          "credits": 2
+        },
+        {
+          "id": "20211:34715",
+          "section": "34715",
+          "prefix": "PRIN",
+          "number": "526",
+          "title": "Virtual Maker Lab",
+          "enrolled": 8,
+          "capacity": 12,
+          "credits": 2
+        },
+        {
+          "id": "20211:34716",
+          "section": "34716",
+          "prefix": "PRIN",
+          "number": "530",
+          "title": "Business Essentials for Product Innovators",
+          "enrolled": 5,
+          "capacity": 12,
+          "credits": 4
+        },
+        {
+          "id": "20211:34730",
+          "section": "34730",
+          "prefix": "PRIN",
+          "number": "550",
+          "title": "Industry Lab",
+          "enrolled": 5,
+          "capacity": 12,
+          "credits": 2
+        }
+      ],
+      "totals": {
+        "enrollment": 1070,
+        "capacity": 1553,
+        "available": 483,
+        "sections": 62,
+        "sch": 3412,
+        "omittedSections": 9,
+        "omittedEnrollment": 5
+      },
+      "excluded": [
+        {
+          "section": "10222",
+          "reason": "Cancelled"
+        }
+      ],
+      "code": 20211,
+      "label": "Spring 2021",
+      "url": "https://classes.usc.edu/term/20211/catalogue/school",
+      "snapshotAt": "2026-11-29T18:22:04.762Z",
+      "snapshot": "11/29/2026, 10:22:04 AM PST",
+      "error": null
+    },
+    "summer": {
+      "rows": [
+        {
+          "id": "20212:10229",
+          "section": "10229",
+          "prefix": "ACAD",
+          "number": "419",
+          "title": "Professional Internship",
+          "enrolled": 1,
+          "capacity": 1,
+          "credits": 2
+        },
+        {
+          "id": "20212:10248",
+          "section": "10248",
+          "prefix": "ACAD",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 20,
+          "credits": null
+        },
+        {
+          "id": "20212:10249",
+          "section": "10249",
+          "prefix": "ACAD",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 20,
+          "credits": null
+        },
+        {
+          "id": "20212:34055",
+          "section": "34055",
+          "prefix": "IDSN",
+          "number": "505",
+          "title": "Intensive",
+          "enrolled": 14,
+          "capacity": 25,
+          "credits": 1
+        },
+        {
+          "id": "20212:34060",
+          "section": "34060",
+          "prefix": "IDSN",
+          "number": "510",
+          "title": "Integrative Practices Residential",
+          "enrolled": 21,
+          "capacity": 22,
+          "credits": 2
+        },
+        {
+          "id": "20212:34062",
+          "section": "34062",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 20,
+          "capacity": 24,
+          "credits": 2
+        },
+        {
+          "id": "20212:34073",
+          "section": "34073",
+          "prefix": "IDSN",
+          "number": "520",
+          "title": "Design Essentials",
+          "enrolled": 24,
+          "capacity": 25,
+          "credits": 3
+        },
+        {
+          "id": "20212:34083",
+          "section": "34083",
+          "prefix": "IDSN",
+          "number": "525",
+          "title": "Business Essentials",
+          "enrolled": 24,
+          "capacity": 25,
+          "credits": 3
+        },
+        {
+          "id": "20212:34093",
+          "section": "34093",
+          "prefix": "IDSN",
+          "number": "530",
+          "title": "Technology Essentials",
+          "enrolled": 12,
+          "capacity": 20,
+          "credits": 3
+        },
+        {
+          "id": "20212:34097",
+          "section": "34097",
+          "prefix": "IDSN",
+          "number": "533",
+          "title": "Visual Software Development",
+          "enrolled": 15,
+          "capacity": 20,
+          "credits": 2
+        },
+        {
+          "id": "20212:34103",
+          "section": "34103",
+          "prefix": "IDSN",
+          "number": "540",
+          "title": "Processes and Perspectives",
+          "enrolled": 21,
+          "capacity": 22,
+          "credits": 4
+        },
+        {
+          "id": "20212:34113",
+          "section": "34113",
+          "prefix": "IDSN",
+          "number": "545",
+          "title": "Integrative Project",
+          "enrolled": 37,
+          "capacity": 40,
+          "credits": 2
+        },
+        {
+          "id": "20212:34116",
+          "section": "34116",
+          "prefix": "IDSN",
+          "number": "546",
+          "title": "Integrative Studio",
+          "enrolled": 13,
+          "capacity": 15,
+          "credits": 2
+        },
+        {
+          "id": "20212:34123",
+          "section": "34123",
+          "prefix": "IDSN",
+          "number": "550",
+          "title": "Opportunity and Uncertainty",
+          "enrolled": 24,
+          "capacity": 25,
+          "credits": 4
+        },
+        {
+          "id": "20212:34143",
+          "section": "34143",
+          "prefix": "IDSN",
+          "number": "560",
+          "title": "Narrative and Storytelling",
+          "enrolled": 22,
+          "capacity": 25,
+          "credits": 4
+        },
+        {
+          "id": "20212:34167",
+          "section": "34167",
+          "prefix": "IDSN",
+          "number": "577",
+          "title": "Finance for Entrepreneurs",
+          "enrolled": 18,
+          "capacity": 20,
+          "credits": 3
+        },
+        {
+          "id": "20212:34170",
+          "section": "34170",
+          "prefix": "IDSN",
+          "number": "585",
+          "title": "Capstone",
+          "enrolled": 10,
+          "capacity": 35,
+          "credits": 3
+        },
+        {
+          "id": "20212:34184",
+          "section": "34184",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 3,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20212:34185",
+          "section": "34185",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20212:34188",
+          "section": "34188",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 2,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20212:34189",
+          "section": "34189",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20212:34190",
+          "section": "34190",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20212:34191",
+          "section": "34191",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 5,
+          "credits": null
+        },
+        {
+          "id": "20212:34197",
+          "section": "34197",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 25,
+          "capacity": 28,
+          "credits": 3
+        },
+        {
+          "id": "20212:34728",
+          "section": "34728",
+          "prefix": "PRIN",
+          "number": "550",
+          "title": "Industry Lab",
+          "enrolled": 1,
+          "capacity": 1,
+          "credits": 2
+        }
+      ],
+      "totals": {
+        "enrollment": 307,
+        "capacity": 443,
+        "available": 136,
+        "sections": 25,
+        "sch": 837,
+        "omittedSections": 8,
+        "omittedEnrollment": 5
+      },
+      "excluded": [
+        {
+          "section": "34727",
+          "reason": "Cancelled"
+        },
+        {
+          "section": "34726",
+          "reason": "Cancelled"
+        }
+      ],
+      "code": 20212,
+      "label": "Summer 2021",
+      "url": "https://classes.usc.edu/term/20212/catalogue/school",
+      "snapshotAt": "2026-11-29T18:22:08.524Z",
+      "snapshot": "11/29/2026, 10:22:08 AM PST",
+      "error": null
+    }
+  }
+}
